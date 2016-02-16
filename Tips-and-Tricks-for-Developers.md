@@ -13,3 +13,5 @@ Example crash investigation start on Linux:
     
     # inspect the callstack
     (gdb) backtrace
+
+Define _DEBUG to get extra debug output.
