@@ -1,8 +1,8 @@
 # JA2-Stracciatella Continued Wiki
 
 Most info is in the README, but do check these pages:
-* FAQ
+* [[FAQ]]
 * New Features
-* Tips and Tricks for Developers
+* [[Tips and Tricks for Developers]]
 * [Drawing Board](https://bitbucket.org/gennady/ja2-stracciatella/wiki/Drawing%20Board)
 * ModPack
