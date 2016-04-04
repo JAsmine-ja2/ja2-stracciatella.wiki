@@ -2,6 +2,8 @@
 
 ## In Game
 
+To enable debugging output and tools start the game with the `-debug` parameter.
+
 ### Tactical Screen
 
 - `F11` for Quest Debug Screen 
